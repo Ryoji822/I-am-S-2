@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.0",
+  "run_id": "gha-48972856446-1",
+  "date": "2026-12-12",
+  "started_at": "2026-12-12T21:13:56.493462+09:00",
+  "mode": "shadow",
+  "model": "opencode-go/glm-5.3",
+  "opencode_version": "1.18.31",
+  "code_version": "learning-v3-dossiers",
+  "prompt_hashes": {
+    "collect": "133b28b6bc233fe3c843b6d4e1e19c821552f0e481a1cafc4c55660b96709a0e",
+    "blue": "e0e06907d417b7ba4fb247640d53bb96eafccb223ac48ed1542ef84c72aae3b4",
+    "red": "58ed0bf6605ac1592199f8f9646d2097ddcd2f71e263e68388317b24c57b86dc",
+    "arbiter": "338e9167e16f55b320d881a81b162d314215e98f76d3822d7266d3a6987471da"
+  },
+  "revision_before": "70a14b2fb15c3ac38cb6a99fb00e3d3fcc257effb7b04bb0775cdba5113276d6",
+  "quality": "partial",
+  "outcome": "partial",
+  "gaps": [
+    "Anthropic「Updating the alignment and AI R&D risk assessments from our August Risk Report」（https://www.anthropic.com/news/risk-report-updates、ニュース一覧の表示はDec 10, 2026のみ）は公開時刻が確認できないためevidence化できず。METRの外部レビュー（EVD-20261123-0001・EVD-20261124-0002）が指摘した破滅的リスク・自動化R&D加速の過小伝達が今回の更新でどう改められたかが今回の最重要の未確認点。本文取得を1回試みたが応答が切り詰められて読み取れず、保存済み全文へのアクセスも制限され、再取得は原資料5件の上限で断念した。次回は本文の読み取りと、時刻付き構造化データ（schema.org datePublished等）の有無確認を最優先にする。",
+    "Anthropic「Measuring model capabilities for pacing the frontier」（https://www.anthropic.com/research/measuring-capabilities-pacing-frontier、Jared Kaplan執筆、一覧の表示はDec 4, 2026のみ）も公開時刻が確認できないためevidence化できず。Anthropicが事前学習損失曲線を公開し、フロンティアのペーシング指標としての損失の利害を論じるという事実のみ把握。本文は未確認で、METRの2026-11-24投稿（OpenAIの事前学習損失データの解釈）と並ぶ開示として内容確認が残る。",
+    "OpenAI公式料金ページ（https://developers.openai.com/api/docs/pricing/）は公開日時の表示がなくevidence化できない。今回の直接確認では、gpt-6.3-astra標準$8.00/$40.00（1Mトークン・ショートコンテキスト）がgpt-6.2-astraと同額で新たに掲載され、gpt-5.6-sol $5.00/$30.00・gpt-6.2-sol $2.00/$10.00・gpt-6.2-astra $8.00/$40.00・gpt-6-astra $10.00/$50.00は2026-12-06記録（EVD-20261206-0001）と同一で、既存モデルの値上げは確認されなかった。GPT-6.2 Astra/SolのUltrafastプロモーション終了（2027-02-28、太平洋時間）と2027-03-01以降標準6倍への引き上げ予告も前回記録と同一。変更日時は特定できない。",
+    "METR索引で確認した未記録の公表2件は本文未確認（索引の表示は日付のみ）。「Summary of METR's predeployment evaluation of Claude Mythos 5.2」（https://metr.org/blog/2026-11-09-claude-mythos-5-2/、2026-11-09）は、2026-11-09発売のAnthropic新旗艦（Claude Fable 5.2・Mythos 5.2、一覧が日付のみのため未記録）に対する独立した展開前評価で、MET-SAFETY・RISK-SAFETY・H-ANT-001（次回確認2026-12-23頃）の確認観察に直結する。「Interpreting a recent acceleration in pretraining loss」（https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/、2026-11-24）はOpenAIが公開した事前学習損失データ（2026年初頭以来数倍の速さで低下）の独立解釈で、能力加速を扱うW1・W2・RISK-SAFETYの材料。METRの個別記事はschema.org datePublishedで公開時刻を確認できた前例が多いため、次回の原資料取得の最優先候補。",
+    "METR索引には他にも保存記録のない公表がある（いずれも本文未確認、日付表示のみ）。「AI systems could cover up misbehavior」（https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior/、2026-10-06、AIが不祥事の証拠を隠す可能性と観察可能性のセキュリティ扱い）、「Update on Security at METR」（https://metr.org/blog/2026-08-31-security-update/、2026-08-31、METR自身への2件のセキュリティ事案）、「Funding update」（https://metr.org/blog/2026-08-14-funding-update/、2026-08-14、約7,100万ドルの調達）。",
+    "今回記録した新着12件（EVD-20261212-0002〜0013）はすべてフィードの標題・説明文が根拠で、個別記事本文は未確認。特にGPT-6.3 Astra発表本文（https://openai.com/index/introducing-gpt-6-3-astra）の性能主張・提供条件・日本での提供範囲、Mozilla事例の146件の測定条件、資源消費研究の手法と数値は未確認。openai.com/index/の個別URLは従来403となる可能性がある。",
+    "前回の当日確認は2026-12-06（EVD-20261206-0001）で、今回の確認まで6日空いている。2026-12-07〜12-11の間に一時掲載され削除された公表があれば、今回のフィード・一覧確認では検知できない。",
+    "月次項目（採用・実質賃金・顧客維持・所得分配の公表値）の確認は、今回の原資料5件を日次の安全・価格確認と新着一括取得に充てたため未実施。総務省・厚生労働省の12月公表（労働力調査・毎月勤労統計等）は次回の確認候補。また登録済みmetricsはすべてstatus=definition_candidateでpopulation・quality_protocolが未登録のため、observationは今回も作成していない。",
+    "METR上院証言（EVD-20261129-0002）の脚注先の一次確認（UK AISIの無権限行動報告、Anthropicのサイバー評価、Meta Muse Spark 1.1の試験誤設定、Google Geminiによる3社侵害とする報道、RubyGemsへの攻撃、Transluceのurlquery.net観測）は今回も原資料上限のため未実施で、「業界全体で同種事案が多数」という見立ての裏付けは未確認のまま。OpenAI自身のHugging Face事件報告（https://openai.com/index/hugging-face-incident-and-the-road-ahead/）も公開時刻が日付のみのため引き続き未記録（2026-11-29のgapsから繰越し）。"
+  ],
+  "usage": {
+    "collect": {
+      "cost": 0.50151488,
+      "unit": "provider_reported_USD",
+      "steps": [
+        {
+          "cost": 0.1378054,
+          "tokens": {
+            "total": 84371,
+            "input": 77809,
+            "output": 120,
+            "reasoning": 6442,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        },
+        {
+          "cost": 0.15162956,
+          "tokens": {
+            "total": 134560,
+            "input": 39591,
+            "output": 36,
+            "reasoning": 17237,
+            "cache": {
+              "write": 0,
+              "read": 77696
+            }
+          }
+        },
+        {
+          "cost": 0.03664984,
+          "tokens": {
+            "total": 134972,
+            "input": 182,
+            "output": 54,
+            "reasoning": 272,
+            "cache": {
+              "write": 0,
+              "read": 134464
+            }
+          }
+        },
+        {
+          "cost": 0.17543008,
+          "tokens": {
+            "total": 166967,
+            "input": 318,
+            "output": 7477,
+            "reasoning": 24324,
+            "cache": {
+              "write": 0,
+              "read": 134848
+            }
+          }
+        }
+      ]
+    },
+    "blue": {
+      "status": "skipped_partial_collection"
+    },
+    "red": {
+      "status": "skipped_partial_collection"
+    },
+    "arbiter": {
+      "status": "skipped_partial_collection"
+    }
+  },
+  "daily_budget": null,
+  "monthly_budget": null,
+  "finished_at": "2026-12-12T12:23:27.034749+00:00",
+  "revision_after": "4a96f89ff923d065201597fefae916fc241c5afbfb1b979add0475dfdafebdd0",
+  "dossier_hash": "5ea80b57d36d8f1ef1ee9c2be62886169ee8aaab4ae678f5c8f48b460a16e301"
+}
