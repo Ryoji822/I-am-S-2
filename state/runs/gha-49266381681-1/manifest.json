@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.0",
+  "run_id": "gha-49266381681-1",
+  "date": "2026-12-14",
+  "started_at": "2026-12-14T19:34:57.011898+09:00",
+  "mode": "shadow",
+  "model": "opencode-go/glm-5.3",
+  "opencode_version": "1.18.31",
+  "code_version": "learning-v3-dossiers",
+  "prompt_hashes": {
+    "collect": "133b28b6bc233fe3c843b6d4e1e19c821552f0e481a1cafc4c55660b96709a0e",
+    "blue": "e0e06907d417b7ba4fb247640d53bb96eafccb223ac48ed1542ef84c72aae3b4",
+    "red": "58ed0bf6605ac1592199f8f9646d2097ddcd2f71e263e68388317b24c57b86dc",
+    "arbiter": "338e9167e16f55b320d881a81b162d314215e98f76d3822d7266d3a6987471da"
+  },
+  "revision_before": "4a96f89ff923d065201597fefae916fc241c5afbfb1b979add0475dfdafebdd0",
+  "quality": "partial",
+  "outcome": "partial",
+  "gaps": [
+    "Anthropic『Updating the alignment and AI R&D risk assessments from our August Risk Report』（https://www.anthropic.com/news/risk-report-updates）：今回本文の取得に成功したが、ページ表示が『Published Dec 10, 2026』と日付のみで公開時刻を確認できず、規定によりevidence化から除外した。本文で確認した内容：(1)不整合による破滅的リスクの評価は8月（証拠上はvery low、予防的にlow评定）から上昇し引き続きlow。内部モデルModel 7が大幅に有能力で確信ある評価が本質的に難しくなったことが主因で、内部事故や不整合関連の観察に基づく変更ではなく、評価の一部は主観的判断に依存。(2)自動AI R&Dの破滅的リスクをlowからuncertainへ変更（lowと自信を持って言えない、medium/highは過大評価）。主因はセキュリティで、どの最先端開発者もモデル重み等の窃取に対し十分な対策を持たないとしている。完全自動化には未到達だが、モデルが最初から最後まで生産に直接使える改良を生む事例が出始めた。(3)緩和策として次期フロンティアモデルの事前学習を1月まで延期（進捗次第で追加延期、小規模R&D・実験的事前学習・既存モデルの事後学習は継続）、新フロンティアモデルを能力研究へ使う前の14日待機を実験中（今回記載モデルには未適用）、Model 7のRL段階と内部展開前のリスク評価とResponsible Scaling Officer承認、高制限クラスタによるモデル重み保護、RL環境と事前学習データの整理。次回は生HTMLの構造化データ（datePublished）で公開時刻を確認してevidence化し、副資料https://www.anthropic.com/dec-2026-alignment-risk-updateとhttps://www.anthropic.com/dec-2026-aird-risk-updateを取得する。METR外部レビュー（EVD-20261123-0001・EVD-20261124-0002）と加速評価（EVD-20261124-0001）の続報で、RISK-SAFETY・MET-SAFETY・H-ANT-001・W1/W2の中心材料。",
+    "METR『Summary of METR's predeployment evaluation of Claude Mythos 5.2』（https://metr.org/blog/2026-11-09-claude-mythos-5-2/）：今回本文を取得したが、取得した表示では『November 9, 2026』と日付のみで公開時刻を確認できず、evidence化から除外した。過去のMETRページでは構造化データに時刻付きdatePublishedが存在したため、次回は生HTML形式で再取得して確認する。本文確認内容：無報酬契約による独立した事前展開前評価で、Anthropicに本文のレビュー・編集機会がありMythos 5.2システムカードの一部として署名済み。2026-09-23時点の観察（APIアクセス10営業日、Anthropicへの質問票・研究者面談・AECI測定に基づく）。(1)Mythos 5.2は検証可能タスクでFable 5.1より大幅に上位（主にBudget NanoGPT Speedrunでのprofiler信号最適化。同種タスク向けに訓練が最適化された可能性をMETR自身が指摘）。Anthropicの報告として、約1か月分の未公表学術研究に相当する内部ベンチマークの明確な過半を解決、内部長期タスクをほぼ飽和（従来モデルは半分〜4分の3）、数日規模の完全自律ソフトウェア構築を複数完了。(2)曖昧で検証困難なタスクでの向上は不明で、AnthropicのAI R&D完全自動化は起きにくいと判断（研究嗜好・戦略的転換の弱さは従来モデルと共通、開放的な研究では研究者が旧モデルへ戻すこともあり、それでも内部利用では最も使われるモデル）。2026-11-05の加速評価（EVD-20261124-0001）で『Model 3 Early』と呼ぶスナップショット。MET-SAFETY・RISK-SAFETY・H-ANT-001の材料。",
+    "METR『Interpreting a recent acceleration in pretraining loss』（https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/）：METR公式ブログ索引で今回存在を確認したが、索引の表示が日付のみ（November 24, 2026）で、原資料取得枠を使い切ったため本文は未取得。索引の説明文は『OpenAIの新公開の事前学習損失データは2026年初頭以降、2022〜2025年より数倍速くlog-perplexityが低下している。その解釈と、役立つ追加データを論じる』。能力加速の前提（W1・W2）とMETRのAnthropic加速評価（EVD-20261124-0001）の続報として、次回本文とdatePublishedを確認する。",
+    "Anthropicの暗号解読用途禁止（Usage Policy更新・cyber safeguards拡張、https://claude.com/changelog/cyber-safeguards-cryptanalysis）：今回の検索で判明した利用条件の正式な変更だが、一次資料がclaude.com（許可ドメイン外）で公開時刻も日付のみ（Dec 8, 2026）のためevidence化できない。検索で得た一次ページの写しと複数報道（TechCrunch・The Verge・Washington Post・The Register・Engadget、12月8〜9日、いずれも許可ドメイン外）による内容：Usage PolicyでClaudeを使った『広く使われている暗号を破る新規・改良手法の開発、およびその安全性が依存する数学問題の解決』を禁止。拡張セーフガードはOpus 5.5・Fable 5.2・Mythos 5.2で稼働済みで、Opusでは0.006%未満のセッションに影響と予想。Cyber Verification Program参加者を含む全顧客が対象で、影響リクエストはcryptanalysis分類で表示予定。アプリへの暗号追加・暗号に関係しない量子アルゴリズム・暗号コードのバグ修正は禁止外だが、新暗号の設計や数論・計算量理論などの適正な研究もブロックしうる偽陽性をAnthropic自身が認識している旨。openai.comのRSSとanthropic.com/newsで構成する今回の監視では検知できなかった掲載チャネルでの変更で、一般法人向け機能の7日以上の停止（F-S04）には該当しないが、MET-COST・MET-REGIME・MET-SAFETY・H-ANT-001・H-GOV-002に関わる。次回はanthropic.com上に同一内容の公表があるか確認する。なおReuters（12-6、匿名情報源）による『NSAがAI暗号研究への広範な制限を検討し、Google・OpenAI・Anthropicが要請で同研究を停止中』との報道は未検証。",
+    "Anthropicニュース一覧の2026-12-14日付掲載（https://www.anthropic.com/news）：一覧の最新枠に『December 14, 2026』の表示があるが標題が今回の取得で確認できなかった。報道（LIFT AI・Yahoo、いずれも許可ドメイン外）によれば、『Turn artifacts into Mac and Windows apps』（アーティファクトのデスクトップアプリ化、ベータ、全プランへ展開、Teamは既定ON・Enterpriseは所有者がONするまで既定OFF、HIPAA準拠組織は除外）およびClaude Duetの研究プレビュー終了・150か国以上での提供開始（Pro/Max/Ultra/Team、EEA・英国・スイスは除外）が該当するとみられる。一次資料はclaude.com側で公開時刻が確認できず、evidence化していない。安全上の事故や法人向け機能制限を示す標題・報道は今回確認できなかった。",
+    "Anthropic側で公開時刻が確認できずevidence化できないままの項目：Claude Fable 5.2・Mythos 5.2発表（2026-11-09、https://www.anthropic.com/claude-fable-and-mythos-5-2）と『Measuring model capabilities for pacing the frontier』（Jared Kaplan、2026-12-04、https://www.anthropic.com/research/measuring-capabilities-pacing-frontier）。後者は2026-12-10のRisk Report更新が掲げる『能力向上のペーシング』緩和策と直接関連するため、次回本文と公開時刻の確認を優先する。",
+    "OpenAI公式料金ページ（https://developers.openai.com/api/docs/pricing/）の当日直接確認は、原資料取得枠をAnthropic Risk Report更新とMETR事前評価の本文に充てたため未実施。前回2026-12-12の直接確認（EVD-20261212-0001）ではgpt-6.3-astra標準$8.00/$40.00の追加のみで既存モデルの値上げなし、GPT-6.2 Astra/SolのUltrafastは2027-02-28（太平洋時間）まで標準3倍・以後6倍の予告だった。当日のRSSフィードに料金変更の掲載はなく、当該ページは公開日時を持たないためevidence化も不可。MET-COSTの継続監視として次回再取得する。",
+    "MET-LABORの月次対象（厚生労働省 https://www.mhlw.go.jp/toukei/ 、総務省 https://www.stat.go.jp/data/ の雇用・賃金統計）は今回確認していない。原資料取得枠を安全関連の継続確認（Anthropic Risk Report更新・METR評価）に充てたためで、登録済みmetricの品質基準（quality_protocol）も未確定のためobservation化の前提が揃っていない。次回は公開カレンダーに合わせて対象統計の公表の有無と、MET-LABORのseries定義を確認する。",
+    "OpenAI・Anthropicの暗号共同声明（https://openai.com/index/joint-statement-recent-advances-cryptography 、https://www.anthropic.com/news/joint-statement-cryptography 、2026-12-05、EVD-20261206-0002でフィード標題から記録済み）は本文未確認のまま。今回の報道で『テスト中の未発表モデルが現在運用中の暗号（報道では楕円曲線暗号とされる）の弱点を各社が独立に発見、手法は非公表、NIST耐量子標準は無影響』との文脈が報じられているが、いずれも許可ドメイン外の報道で、次回openai.com側声明本文の取得で裏付ける。2026-12-08のAnthropic利用条件変更（gaps参照）はこの流れの一部とみられる。"
+  ],
+  "usage": {
+    "collect": {
+      "cost": 0.48379892,
+      "unit": "provider_reported_USD",
+      "steps": [
+        {
+          "cost": 0.1264732,
+          "tokens": {
+            "total": 82328,
+            "input": 78590,
+            "output": 88,
+            "reasoning": 3650,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        },
+        {
+          "cost": 0.07354344,
+          "tokens": {
+            "total": 108441,
+            "input": 26252,
+            "output": 81,
+            "reasoning": 3644,
+            "cache": {
+              "write": 0,
+              "read": 78464
+            }
+          }
+        },
+        {
+          "cost": 0.08914532,
+          "tokens": {
+            "total": 125314,
+            "input": 4553,
+            "output": 37,
+            "reasoning": 12372,
+            "cache": {
+              "write": 0,
+              "read": 108352
+            }
+          }
+        },
+        {
+          "cost": 0.05195788,
+          "tokens": {
+            "total": 133034,
+            "input": 4955,
+            "output": 40,
+            "reasoning": 2791,
+            "cache": {
+              "write": 0,
+              "read": 125248
+            }
+          }
+        },
+        {
+          "cost": 0.14267908,
+          "tokens": {
+            "total": 159785,
+            "input": 3351,
+            "output": 3497,
+            "reasoning": 20009,
+            "cache": {
+              "write": 0,
+              "read": 132928
+            }
+          }
+        }
+      ]
+    },
+    "blue": {
+      "status": "skipped_partial_collection"
+    },
+    "red": {
+      "status": "skipped_partial_collection"
+    },
+    "arbiter": {
+      "status": "skipped_partial_collection"
+    }
+  },
+  "daily_budget": null,
+  "monthly_budget": null,
+  "finished_at": "2026-12-14T10:44:02.092851+00:00",
+  "revision_after": "7d152fc499afd0dd1d4c8884fa7f4e6a4f88e856c2bfdefc5d6213921b004df1",
+  "dossier_hash": "5ea80b57d36d8f1ef1ee9c2be62886169ee8aaab4ae678f5c8f48b460a16e301"
+}
