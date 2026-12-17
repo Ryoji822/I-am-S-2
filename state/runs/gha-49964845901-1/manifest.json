@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.0",
+  "run_id": "gha-49964845901-1",
+  "date": "2026-12-17",
+  "started_at": "2026-12-17T12:06:54.254214+09:00",
+  "mode": "shadow",
+  "model": "opencode-go/glm-5.3",
+  "opencode_version": "1.18.31",
+  "code_version": "learning-v3-dossiers",
+  "prompt_hashes": {
+    "collect": "133b28b6bc233fe3c843b6d4e1e19c821552f0e481a1cafc4c55660b96709a0e",
+    "blue": "e0e06907d417b7ba4fb247640d53bb96eafccb223ac48ed1542ef84c72aae3b4",
+    "red": "58ed0bf6605ac1592199f8f9646d2097ddcd2f71e263e68388317b24c57b86dc",
+    "arbiter": "338e9167e16f55b320d881a81b162d314215e98f76d3822d7266d3a6987471da"
+  },
+  "revision_before": "7d152fc499afd0dd1d4c8884fa7f4e6a4f88e856c2bfdefc5d6213921b004df1",
+  "quality": "partial",
+  "outcome": "partial",
+  "gaps": [
+    "https://www.anthropic.com/news/risk-report-updates（Updating the alignment and AI R&D risk assessments from our August Risk Report、Dec 10, 2026表示）: 今回本文を取得し内容を確認したが、公開時刻が日付のみで時刻を確認できないためevidenceから除外した。確認した内容: 2026年8月のRisk Reportの2更新を公表。①不整合による破滅的リスクの評価は「低い」のままだが8月比で上昇（8月は証拠上very lowと考えつつ予防的にlowと評価。今回の変更は内部事故や特定の観察によるものではなく、現行最高モデル（更新文書でModel 7）が8月報告の対象より大幅に高能力で評価の確信が難しくなったためで、新評価は主観的判断に一部依存し、評価と緩和策の改善を併記）。②自動AI R&Dの破滅的リスクを「低い」から「不確実」へ変更（低いと自信を持って言えず、medium/highは過大表現。中心理由はsecurityで、どのフロンティア開発者も洗練された脅威主体によるモデル重み等の窃取を止める十分なsecurityを持たない。完全自動化には至っていないが、モデルが単独で最初から最後まで作った改良を本番で直接使える事例が出始めており、意図的なペーシングがなければ開発はさらに加速しうる）。③緩和策として、次期フロンティアモデルの事前学習を1月まで延期（Dec 10時点の文面で年は明記なし、直近の2027年1月と解釈。モデル重みのsecurityとアライメント品質の改善が条件で、不満足ならさらに延期。小規模R&D・実験的事前学習・既存モデルの事後学習は継続し、小規模R&Dで失った時間の一部を取り戻す見込み。CEO Dario Amodeiの論考を引用）、新フロンティアモデルを能力研究に使う前の14日待機期間を試験運用（今回の対象モデルには未適用・見直し可能性あり）。④安全・security投資として、RL段階と内部展開前のリスク評価（将来は事前学習前・外部展開前にも拡大し、Responsible Scaling Officerの承認が必要）、モデル重み窃取対策の高度制限クラスタ（最も高能力なモデルの訓練・実行で必須化）、不正行為を報酬づける欠陥RL環境と事前学習データの改善。次回の完全なRisk Reportは数か月内公表予定。関連記事としてOct 23付けAn alignment assessment of the UK AISI cybertesting incident（/research/alignment-assessment-ukaisi）へのリンクあり（未取得）。METRレビュー群（EVD-20261123-0001・EVD-20261124-0001/0002）へのAnthropic側対応本文の確認は今回が初。公開時刻の確認手段（構造化データ・SEC提出書類等）を次回探索し、確認できればevidence化する。",
+    "Anthropic公式ニュース一覧で確認した2026-12-10以降の新着3件は、いずれも公開時刻が日付のみのためevidence化できなかった。①Advancing the Model Hardware Standard with Arm（Dec 16, 2026表示、https://www.anthropic.com/news/model-hardware-standard-arm、Announcements分類）: ArmとHHMI Janeliaと、AIエージェントが操作できる物理機器の範囲を広げるとの標題・説明文。本文未取得。②Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine（Dec 15, 2026表示、https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia、Security分類）: Claudeがロシアのウクライナ戦争向けの欺瞞的な外国人採用作戦に使われた経緯とAnthropicの対応・妨害を報告するとの標題・説明文。実世界での人間による悪用の当事者報告でMET-SAFETYの監視対象に近いが、一般法人向け機能の7日以上の制限（F-S04）には該当せず、自律エージェントの事故でもない。本文未取得で、規模・手法・対応の詳細は未確認。次回の本文確認を優先したい。③Policy principles for embedding independent evaluators in frontier AI companies（Dec 15, 2026表示、https://www.anthropic.com/news/policy-principles-embedded-evaluators、Policy分類）: 独立評価者をフロンティアAI企業内部に組み込む法律のための7原則（アクセス・独立性・公表・政府の行動）との標題・説明文。METR・LSVP関連の制度論（H-GOV-001/002・MET-REGIME）。本文未取得。",
+    "Anthropic公式ニュース一覧の冒頭に「December 17, 2026」の単独日付表示（標題なし）があり、2026-12-14の前回確認（EVD-20261214-0001）でも当日日付の同様の表示があったことから、取得日に追随するページの表示とみられる。ただし標題が確認できないため、当日付の新規公告の有無は断定できない。All news一覧の最上位はArm公告（Dec 16表示）で、安全上の事故や機能制限に該当する標題は現れなかった。",
+    "Anthropic Institute「Evidence from scaling agents at Anthropic」（https://www.anthropic.com/institute/scaling-agents、Dec 15, 2026表示）: 今回html形式で本文取得を試みたが、応答が約82万バイトに達し表示が切り詰められ、内容も公開時刻も確認できなかった。未検証の検索結果では、2026年10月時点で最も使われる内部エージェント基盤に常時約43,000体のエージェントが稼働（従業員約5,300人比、4分の3は10体以上のチームで稼働）、1人週以上の長期仕事が3月の4%から10月は約70%へ増加、エージェントが本コードベースのマージ済み変更の90%超を作成、2026年Q2の1貢献者1日あたりマージコード量は2025年以前の平均の約8倍、との主張。MET-AUTO・LINK-AUTO-HOURS・H-CAR-001〜003・W1/W2に直結する当事者数値開示の可能性が高いが、今回の記録には採用していない。次回、本文の分割取得または別形式での再取得と公開時刻の確認を優先的に行うべき。",
+    "METRの未確認公表: 2026-12-12の索引確認（EVD-20261212-0001）で把握していた2026-11-24付けの事前学習損失加速関連の公表は、今回もURL・本文とも確認できなかった。また未検証の検索情報として、metr.org/feed.xmlに今回確認した2026-11-09付けMythos 5.2事前評価と2026-11-20付けQ4能力更新（market-overview section-06参照）以外の項目があり、集計サイト（evald.ai、許可ドメイン外・未検証）には2026-12-11付けのMETR Blog項目の表示もあった。metr.org側に12月の新規公表が存在する可能性があるため、次回metr.org/feed.xmlまたは索引の直接取得で確認する。",
+    "OpenAI公式料金ページ（https://developers.openai.com/api/docs/pricing/）の当日直接確認は未実施。今回の原資料取得枠5件を、日次監視（OpenAIフィード・Anthropic一覧）、Risk Report更新本文、METR事前評価本文、scaling agentsの取得に充てたため。最終確認は2026-12-12（EVD-20261212-0001）で、gpt-6.3-astra標準$8.00/$40.00の追加と既存モデルの値上げなしを確認済み。今回のフィードにも料金変更の掲載はなかったが、無告知のページ変更は今回の方法では検知できず、次回の確認に持ち越す。",
+    "今回の検索で把握した許可ドメイン外の未検証情報（いずれもevidence化できず記録には採用していない）: ①Bloomberg（2026-12-16、bloomberg.com）: AnthropicがNVIDIA製チップ購入のため約170億ドルの調達を協議中で、Goldman Sachs・Apollo・Blackstoneが手配を検討。NVIDIAの5,000億ドル規模の金融枠組みの第一号と報じる。別報道（AOL転載）に Anthropic株は報道日に横ばいとの言及あり。RISK-SUPPLY（資金・計算資源）・MET-FIRMに関わるため、次回は許可ドメイン内の公式確認手段（Anthropic開示・SEC提出書類等）を探索する。②aibriefs.news（2026-12-17付けアグリゲーター）: 4つの州がOpenAI・Anthropic・Google・Meta・SpaceXをAI安全をめぐり提訴、OpenAIが2027年春にもIPOを検討し提出は2月末の可能性、OpenAIがリーマン予想・abc予想・Schanuel予想の証明を主張する12本の数学論文を投稿、等の標題。Skydiveの性能（既存比10倍速等）やGPT-6.3 AstraのTerminal-Bench 4.1首位等の性能主張も同サイト由来で未検証。③claude.com/resources/product-updates（claude.comは許可ドメイン外・日付のみ）: Claude Duetがresearch previewを終え150か国以上のPro/Max/Ultra/Team向けに提供（Dec 10表示）、Claude TagのSlack内一般提供（Dec 8表示）、Claude Managed Agents for Amazon Bedrock公開プレビュー（Dec 2表示）、別々のchatとCowork体験の非推奨化に向けたUnified Claude移行の管理者向け案内（時期未確認）等の表示。anthropic.com上での正式公告・公開時刻は未確認。",
+    "今回の監視は前回の当日確認（2026-12-14、EVD-20261214-0001）から3日空いている。2026-12-15〜16に一時掲載され削除された公表があれば今回の方法では検知できない。また、Google（docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes）・xAI（x.ai/build/changelog）・ByteDance（seed.bytedance.com）の変更履歴は今回の取得・検索枠で未確認のまま残した。",
+    "今回の検索2回はMETR事前評価の特定とAnthropic新着の確認に充てたため、H-OAI-001・H-OAI-003の月次確認に挙げられていた第三者調査によるOpenAI法人契約の解約・継続情報の探索は未実施のまま（前回2026-11-06レビュー以降も確認できていない）。"
+  ],
+  "usage": {
+    "collect": {
+      "cost": 0.69462532,
+      "unit": "provider_reported_USD",
+      "steps": [
+        {
+          "cost": 0.1716358,
+          "tokens": {
+            "total": 92807,
+            "input": 78905,
+            "output": 92,
+            "reasoning": 13810,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        },
+        {
+          "cost": 0.12287704,
+          "tokens": {
+            "total": 129917,
+            "input": 40864,
+            "output": 107,
+            "reasoning": 10162,
+            "cache": {
+              "write": 0,
+              "read": 78784
+            }
+          }
+        },
+        {
+          "cost": 0.12216732,
+          "tokens": {
+            "total": 163029,
+            "input": 33405,
+            "output": 36,
+            "reasoning": 10036,
+            "cache": {
+              "write": 0,
+              "read": 119552
+            }
+          }
+        },
+        {
+          "cost": 0.04397356,
+          "tokens": {
+            "total": 163310,
+            "input": 619,
+            "output": 54,
+            "reasoning": 141,
+            "cache": {
+              "write": 0,
+              "read": 162496
+            }
+          }
+        },
+        {
+          "cost": 0.2339716,
+          "tokens": {
+            "total": 206939,
+            "input": 304,
+            "output": 10050,
+            "reasoning": 33385,
+            "cache": {
+              "write": 0,
+              "read": 163200
+            }
+          }
+        }
+      ]
+    },
+    "blue": {
+      "status": "skipped_partial_collection"
+    },
+    "red": {
+      "status": "skipped_partial_collection"
+    },
+    "arbiter": {
+      "status": "skipped_partial_collection"
+    }
+  },
+  "daily_budget": null,
+  "monthly_budget": null,
+  "finished_at": "2026-12-17T03:17:58.877882+00:00",
+  "revision_after": "07fb5828011c2b2cf399366e7e0f123117b81def681344a488f759c382316908",
+  "dossier_hash": "5ea80b57d36d8f1ef1ee9c2be62886169ee8aaab4ae678f5c8f48b460a16e301"
+}

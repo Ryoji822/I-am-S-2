@@ -1,0 +1,82 @@
+{
+  "collect": {
+    "cost": 0.69462532,
+    "unit": "provider_reported_USD",
+    "steps": [
+      {
+        "cost": 0.1716358,
+        "tokens": {
+          "total": 92807,
+          "input": 78905,
+          "output": 92,
+          "reasoning": 13810,
+          "cache": {
+            "write": 0,
+            "read": 0
+          }
+        }
+      },
+      {
+        "cost": 0.12287704,
+        "tokens": {
+          "total": 129917,
+          "input": 40864,
+          "output": 107,
+          "reasoning": 10162,
+          "cache": {
+            "write": 0,
+            "read": 78784
+          }
+        }
+      },
+      {
+        "cost": 0.12216732,
+        "tokens": {
+          "total": 163029,
+          "input": 33405,
+          "output": 36,
+          "reasoning": 10036,
+          "cache": {
+            "write": 0,
+            "read": 119552
+          }
+        }
+      },
+      {
+        "cost": 0.04397356,
+        "tokens": {
+          "total": 163310,
+          "input": 619,
+          "output": 54,
+          "reasoning": 141,
+          "cache": {
+            "write": 0,
+            "read": 162496
+          }
+        }
+      },
+      {
+        "cost": 0.2339716,
+        "tokens": {
+          "total": 206939,
+          "input": 304,
+          "output": 10050,
+          "reasoning": 33385,
+          "cache": {
+            "write": 0,
+            "read": 163200
+          }
+        }
+      }
+    ]
+  },
+  "blue": {
+    "status": "skipped_partial_collection"
+  },
+  "red": {
+    "status": "skipped_partial_collection"
+  },
+  "arbiter": {
+    "status": "skipped_partial_collection"
+  }
+}
