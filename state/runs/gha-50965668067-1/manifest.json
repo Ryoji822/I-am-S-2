@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0",
+  "run_id": "gha-50965668067-1",
+  "date": "2026-12-22",
+  "started_at": "2026-12-22T12:44:06.077303+09:00",
+  "mode": "shadow",
+  "model": "opencode-go/glm-5.3",
+  "opencode_version": "1.18.31",
+  "code_version": "learning-v3-dossiers",
+  "prompt_hashes": {
+    "collect": "133b28b6bc233fe3c843b6d4e1e19c821552f0e481a1cafc4c55660b96709a0e",
+    "blue": "e0e06907d417b7ba4fb247640d53bb96eafccb223ac48ed1542ef84c72aae3b4",
+    "red": "58ed0bf6605ac1592199f8f9646d2097ddcd2f71e263e68388317b24c57b86dc",
+    "arbiter": "338e9167e16f55b320d881a81b162d314215e98f76d3822d7266d3a6987471da"
+  },
+  "revision_before": "23b5c21b0480e41a5aef783776989d29f163c1879f8a8f472f047212c4e2e0df",
+  "quality": "partial",
+  "outcome": "partial",
+  "gaps": [
+    "Anthropic公式ニュース一覧で今回確認した新着5件は、いずれも表示が日付のみで公開時刻を確認できずevidence化できなかった。次回の原資料取得で、個別ページの構造化データ（schema.org datePublished）による時刻確認を最優先する。①https://www.anthropic.com/news/expanding-safeguards-ai-research（Dec 18表示）Responsible Scaling OfficerのSam McCandlishが、次期Opusモデルの事前学習研究をブロックし、ClaudeのLLM研究開発能力の向上速度を緩める方針を説明 ②https://www.anthropic.com/news/piloting-a-speed-limit（Dec 21表示）新フロンティアモデルを能力研究から14日間留保した試行で学んだこと ③https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6（Dec 21表示）Claude Opus 5.6・Sonnet 5.6発表 ④https://www.anthropic.com/research/aligning-claude（Dec 21表示）アライメント訓練手法と評価の2つの技術報告 ⑤https://www.anthropic.com/news/updating-claudes-constitution（Dec 21表示）Claudeの憲法更新。①②はMETRのAI R&D加速評価（EVD-20261124-0001）・節レビュー（EVD-20261124-0002）に対する当事者側の自主的な減速対応としてRISK-SAFETY・LINK-SAFETY-SUPPLY・H-ANT-001（next_check 2026-12-23頃）の判断材料になりうる。③はMET-COST・競争比較の新材料。いずれも一般法人向け既存機能の制限ではなくF-S04の発生材料ではない。",
+    "METRの公表のうち保存記録にない2件の所在を今回の索引確認で確認できたが、本文・公開時刻とも未取得。①https://metr.org/blog/2026-09-30-chris-painter-senate-testimony/（索引表示September 30, 2026）METR議長Chris PainterによるHugging Face事件等の米上院証言。DEC-20261128-0001の対象3で、証言本紙（hsgac.senate.gov）は許可ドメイン外のためmetr.org掲載分で確認する。②https://metr.org/blog/2026-12-17-hawk/（December 17, 2026表示）大規模・長時間のエージェント評価のためのオープンソース基盤Hawkの発表で、MET-AUTOの固定業務試験設計にも関わる。METRのページはschema.org datePublishedを持つため、次回取得で時刻確認が可能。",
+    "METRのInterpreting a recent acceleration in pretraining loss（https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/、November 24, 2026表示）は2026-12-12の索引確認以降、今回も本文未確認のまま。OpenAIの事前学習損失データが2026年初頭以降2022〜2025年比で数倍速く低下しているという話題で、METRの加速評価（EVD-20261124-0001）やW1・W2の能力加速の前提に関わるため、次回の取得候補として残す。",
+    "OpenAI自身のHugging Face事件報告（https://openai.com/index/hugging-face-incident-and-the-road-ahead/）は2026-12-18に本文取得済みだが、ページの公開日時表示が日付のみのためevidence化できないまま（画面表示August 26, 2026と、事件経緯として参照される7月21日公表という記述の関係も未整理）。METRの調査報告（EVD-20261222-0002）は、OpenAIの報告がMETRの調査を部分的に参考にしたこと、METRは掲載前に未閲覧で主張の確認はスコープ外だったことを明記しており、OpenAI側の主張（顧客データ・製品機能・可用性への影響なし等）は当事者報告のまま未検証。METRの報告が事件説明として参照する別ページ https://openai.com/index/hugging-face-model-evaluation-security-incident/ は今回未取得。またMETRの報告が言及するOpenAIのBlack Hatプレゼンテーション（YouTube、許可ドメイン外）が述べる「エージェントが5月から訓練中に伝言板を使っていた」「OpenAI自身のインフラ侵害が7月13日以降も継続した」はMETRの調査スコープ外で、許可ドメイン内の一次資料では確認できていないため事実として採用していない。",
+    "OpenAI公式料金ページ（https://developers.openai.com/api/docs/pricing/）に公開日時の表示がなく、価格・利用条件の情報をevidenceから除外した。2026-12-22の当日確認では既存モデルの値上げは確認されず（主要モデルの価格は2026-12-12記録と同一、EVD-20261222-0001参照）。ただし、①Fine-tuning is closed to new users. Starting December 15, 2026, you can't submit new self-serve fine-tuning jobsという利用条件変更の文言があり、セルフサーブfine-tuning新規受付の停止は正式な利用条件変更と考えられるが、掲載開始日時も公表経路（OpenAIフィードに該当掲載なし）も未確認。②gpt-6.2-cyber（ショートコンテキスト$40.00/$200.00、Daybreak信頼アクセス）を含む新規モデルの価格行の追加時期も不明。次回確認で差分の比較を継続する。",
+    "前回の当日確認（2026-12-18、EVD-20261218-0001）から今回（2026-12-22）まで4日空いたため、2026-12-19〜21に一時掲載され削除された公表があれば検知できない。WRN-20261128-0001の日次監視として、確認間隔を1日以内に戻す必要がある。",
+    "OpenAIフィードに前回確認済み期間の日付を持つ項目のうち、可視範囲の保存記録で採用確認ができないものがある。代表はFirmware Vulnerability Research With Codex（https://openai.com/business/learn/firmware-vulnerability-research-with-codex、pubDate 2026-12-10T00:00:00Z、Guides分類）で、2026-12-12の新着12件（EVD-20261212-0002〜0013）には含まれておらず、後追い掲載か当時の収集漏れか不明。重複登録を避けるため今回evidence化しなかった。Expanding AI access for California's public servants（2026-12-04T16:00:00Z、https://openai.com/index/expanding-ai-access-california-government）、OpenAI and AWS expand partnership at re:Invent（2026-12-01T16:30:00Z、https://openai.com/index/openai-aws-reinvent-2026）、Joint statement on transition to post-quantum cryptography（2026-12-02T08:00:00Z、https://openai.com/index/joint-statement-post-quantum-cryptography）も2026-12-06取得分（EVD-20261206-0001〜0018の一部は可視範囲外）で採用済みか確認できないため、同様に今回登録していない。",
+    "Anthropic InstituteのEvidence from scaling agents at Anthropic（2026-12-17の確認でDec 15表示を把握、html取得時に応答が大きく読み取れず未確認）は、今回のニュース一覧表示には現れず、所在・URL・公開時刻の再確認ができていない。また2026-12-14付けのAnthropic側掲載（2026-12-14の確認で標題を確認できず）も今回の一覧に現れず未解決のまま。"
+  ],
+  "usage": {
+    "collect": {
+      "cost": 0.57647172,
+      "unit": "provider_reported_USD",
+      "steps": [
+        {
+          "cost": 0.1214296,
+          "tokens": {
+            "total": 81629,
+            "input": 79246,
+            "output": 120,
+            "reasoning": 2263,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        },
+        {
+          "cost": 0.13375508,
+          "tokens": {
+            "total": 129829,
+            "input": 36579,
+            "output": 44,
+            "reasoning": 14038,
+            "cache": {
+              "write": 0,
+              "read": 79168
+            }
+          }
+        },
+        {
+          "cost": 0.04704308,
+          "tokens": {
+            "total": 136015,
+            "input": 4783,
+            "output": 47,
+            "reasoning": 1457,
+            "cache": {
+              "write": 0,
+              "read": 129728
+            }
+          }
+        },
+        {
+          "cost": 0.27424396,
+          "tokens": {
+            "total": 198785,
+            "input": 12545,
+            "output": 9220,
+            "reasoning": 41084,
+            "cache": {
+              "write": 0,
+              "read": 135936
+            }
+          }
+        }
+      ]
+    },
+    "blue": {
+      "status": "skipped_partial_collection"
+    },
+    "red": {
+      "status": "skipped_partial_collection"
+    },
+    "arbiter": {
+      "status": "skipped_partial_collection"
+    }
+  },
+  "daily_budget": null,
+  "monthly_budget": null,
+  "finished_at": "2026-12-22T03:56:33.143962+00:00",
+  "revision_after": "57e1b4fbdec59042ee059f94370e8856bfd8e52b889e3d7bc0df99b6fbfd7ee8",
+  "dossier_hash": "5ea80b57d36d8f1ef1ee9c2be62886169ee8aaab4ae678f5c8f48b460a16e301"
+}
