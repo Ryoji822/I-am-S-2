@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.0",
+  "run_id": "gha-51713031750-1",
+  "date": "2026-12-25",
+  "started_at": "2026-12-25T11:56:24.254877+09:00",
+  "mode": "shadow",
+  "model": "opencode-go/glm-5.3",
+  "opencode_version": "1.18.31",
+  "code_version": "learning-v3-dossiers",
+  "prompt_hashes": {
+    "collect": "133b28b6bc233fe3c843b6d4e1e19c821552f0e481a1cafc4c55660b96709a0e",
+    "blue": "e0e06907d417b7ba4fb247640d53bb96eafccb223ac48ed1542ef84c72aae3b4",
+    "red": "58ed0bf6605ac1592199f8f9646d2097ddcd2f71e263e68388317b24c57b86dc",
+    "arbiter": "338e9167e16f55b320d881a81b162d314215e98f76d3822d7266d3a6987471da"
+  },
+  "revision_before": "57e1b4fbdec59042ee059f94370e8856bfd8e52b889e3d7bc0df99b6fbfd7ee8",
+  "quality": "partial",
+  "outcome": "partial",
+  "gaps": [
+    "OpenAI公式料金ページ（https://developers.openai.com/api/docs/pricing/）の当日直接確認は未実施。原資料取得枠5件を日次監視3件（OpenAIフィード・Anthropic一覧・METR索引）とMETR本文2件（Amazon Ergoレビュー、事前学習損失記事）に充てたため。最終直接確認は2026-12-22（EVD-20261222-0001、当時既存モデルの値上げなし・GPT-6.2 Cyber掲載・Ultrafastプロモーション終了予告2027-02-28太平洋時間）。次回の取得で価格・利用条件の変更有無を確認する必要がある（MET-COSTの日次項目）。当該ページに公開日時の表示がないため、確認結果はevidence化できずgapsでの記録となる。",
+    "Anthropic公式ニュース一覧（https://www.anthropic.com/news）は公開時刻が日付のみのため、以下の公告はevidence化できていない：Dec 21表示のClaude Opus 5.6・Sonnet 5.6発表、アライメント手法の技術報告2本、憲法更新、AI自己改善の速度制限の試験（Piloting a speed limit on AI self-improvement）、Dec 18のAI研究へのセーフガード拡大、Dec 17のClaude Conjectures（最大1億ドル助成）、Dec 16のArmとのModel Hardware Standard、Dec 15のロシア採用作戦の妨害報告と独立評価者埋め込みの政策原則、Dec 10のAugust Risk Reportの不整合・AI R&D節更新（本文は2026-12-17に取得済みだが公開時刻が日付のみのため記録化されず）。",
+    "Anthropicニュース一覧の最新欄に2026-12-25付け・Announcements分類の項目が表示されていたが、今回のテキスト形式の取得では標題・URLとも確認できなかった。次回、一覧をリンク保持形式で取得するか個別ページを開いて内容を確認する。一覧・個別ページとも公開時刻が日付のみの場合、evidence化は引き続きできない。",
+    "METRの2026-12-04更新注記が示すAnthropic自社の事前学習損失のページ（https://www.anthropic.com/research/measuring-capabilities-pacing-frontier）は今回未取得。METR注記によればAnthropicの損失も2026年に加速しているがOpenAIより顕著さは低く、両社はheld-outデータセットが異なり直接比較できない。次回の取得で本文とschema.org等の公開時刻を確認する（事前学習加速の話題のAnthropic側一次資料）。",
+    "METRの取得済み2ページの言語切替メタデータに/blog/2026-12-15-monitorabilityというURLが含まれていたが、Updates索引（2026-12-22のAmazon Ergoから2026-12-17のHawkへ続く並び）には該当記事がなく、Research・Notes欄への掲載の可能性がある。https://metr.org/blog/2026-12-15-monitorability/ の本文と公開時刻を次回確認する。",
+    "METRのHawk（オープンソースのエージェント評価基盤、Dec 17表示）は索引が日付のみのため本文未確認のまま（前回2026-12-22のgapsから継続）。",
+    "METR議長Chris Painterの米上院証言（Updates索引でSep 30表示、OpenAI/Hugging Face事件と業界全体のAIエージェント事故のパターンを扱う）は本文未取得（前回から継続）。metr.org上の当該ページは許可ドメイン内だが、上院本体のPDF（hsgac.senate.gov）は許可ドメイン外のため使わない。",
+    "今回記録したOpenAIの新着5件はいずれもフィードの標題・説明文に基づく記録で、個別記事本文は未確認。特に「A Sonnet for Another Machine」（https://openai.com/index/surprising-agent-behavior-in-eim1）は安全関連の研究報告で、Hugging Face事件（EVD-20261222-0002）やMETR監視レッドチーミング（EVD-20261128-0001）との対応を確かめるため次回本文の取得を優先する。openai.com/indexの個別ページはこれまで公開時刻が日付のみの表示だったため、本文取得してもフィードpubDate以上の時刻確認は期待できない点に注意。",
+    "前回確認（2026-12-22T03:56UTC）から今回（2026-12-25T02:56UTC）まで約3日空いているため、この間に一時掲載され削除された公表があれば検知できない。",
+    "予測候補F-S01〜F-S05等が要求する基準値（固定業務の総費用・成功率・比較先の実測）は公開一次資料からは取得できず、今回も未登録のまま。MET-COST・MET-AUTOの観測は自社計測または独立実測の整備を待つ。"
+  ],
+  "usage": {
+    "collect": {
+      "cost": 0.54063216,
+      "unit": "provider_reported_USD",
+      "steps": [
+        {
+          "cost": 0.1345362,
+          "tokens": {
+            "total": 85503,
+            "input": 80559,
+            "output": 88,
+            "reasoning": 4856,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        },
+        {
+          "cost": 0.11754808,
+          "tokens": {
+            "total": 118427,
+            "input": 23492,
+            "output": 61,
+            "reasoning": 14426,
+            "cache": {
+              "write": 0,
+              "read": 80448
+            }
+          }
+        },
+        {
+          "cost": 0.05252376,
+          "tokens": {
+            "total": 128052,
+            "input": 6998,
+            "output": 88,
+            "reasoning": 2630,
+            "cache": {
+              "write": 0,
+              "read": 118336
+            }
+          }
+        },
+        {
+          "cost": 0.23602412,
+          "tokens": {
+            "total": 186328,
+            "input": 51263,
+            "output": 6668,
+            "reasoning": 24525,
+            "cache": {
+              "write": 0,
+              "read": 103872
+            }
+          }
+        }
+      ]
+    },
+    "blue": {
+      "status": "skipped_partial_collection"
+    },
+    "red": {
+      "status": "skipped_partial_collection"
+    },
+    "arbiter": {
+      "status": "skipped_partial_collection"
+    }
+  },
+  "daily_budget": null,
+  "monthly_budget": null,
+  "finished_at": "2026-12-25T03:06:38.370350+00:00",
+  "revision_after": "cc7034f929dd64d4d1a1a69aa782d80964ab4f4d24b655de90c274bea706028c",
+  "dossier_hash": "5ea80b57d36d8f1ef1ee9c2be62886169ee8aaab4ae678f5c8f48b460a16e301"
+}
