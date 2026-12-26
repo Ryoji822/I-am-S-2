@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.0",
+  "run_id": "gha-51886282901-1",
+  "date": "2026-12-26",
+  "started_at": "2026-12-26T11:49:47.888174+09:00",
+  "mode": "shadow",
+  "model": "opencode-go/glm-5.3",
+  "opencode_version": "1.18.31",
+  "code_version": "learning-v3-dossiers",
+  "prompt_hashes": {
+    "collect": "133b28b6bc233fe3c843b6d4e1e19c821552f0e481a1cafc4c55660b96709a0e",
+    "blue": "e0e06907d417b7ba4fb247640d53bb96eafccb223ac48ed1542ef84c72aae3b4",
+    "red": "58ed0bf6605ac1592199f8f9646d2097ddcd2f71e263e68388317b24c57b86dc",
+    "arbiter": "338e9167e16f55b320d881a81b162d314215e98f76d3822d7266d3a6987471da"
+  },
+  "revision_before": "cc7034f929dd64d4d1a1a69aa782d80964ab4f4d24b655de90c274bea706028c",
+  "quality": "partial",
+  "outcome": "partial",
+  "gaps": [
+    "【次回最優先・本文未取得】METR「Independent Assessment of Anthropic's Agent Control and Monitoring Systems」（2026-12-22公表と複数の二次報道が報じる。PDF版の検索メタデータは2026-12-23）。URL https://metr.org/blog/2026-12-22-anthropic-control-assessment/ 、PDF https://metr.org/anthropic-control-assessment-dec-2026.pdf 。今回の原資料取得枠5件を日次監視（OpenAIフィード・Anthropic一覧2形式・METR索引・OpenAI料金ページ）に充てたため本文を取得できず、公開時刻（schema.org datePublished）も未確認のためevidence化不可。二次報道（qz.com・BBC・The Next Web・Fortune・The Atlantic・SiliconANGLE・baaa.ai等、いずれも対象外ドメイン）と本文の検索抜粋による予備把握：研究者2名が2026-10-08〜12-11にAnthropic内部滞在、861件のRID作成攻撃でブロック15%・人間表示2%・指摘0件、781件の粗い攻撃でブロック45%・指摘5件、人間精査率0.004〜0.01%、RID経由の訓練データ・推論ログ・監視体制・一部重みへの改竄機会、11-13修正の適応による効果消失、11-19以降の部分修正（12月上旬時点で完全修正なし）。本文確認後にのみ採用可。H-ANT-001（HRV-20261123-0001のnext_check 2026-12-23頃が経過済み）・WRN-20261128-0001・RISK-SAFETY・MET-SAFETY・LINK-SAFETY-SUPPLYの主要材料で、2026-10-22のOpenAI監視レッドチーミング（EVD-20261128-0001）と対になる。",
+    "METR監視の方法限界：Updates索引（https://metr.org/blog/ ）に上記2026-12-22評価が未掲載だった。METRの公開物はResearch・Notes・Risk Assessmentの各節にも掲載され得るため、Updates索引のみの監視では検知できない。次回は各節の最新一覧の直接確認を含める。",
+    "【本文未取得】Anthropic research「OSS Scanner」初期結果：URL https://anthropic.com/research/oss-scanner-dec-2026 （darius.wiki・The Next Web経由で特定・要照合。公表日は2026-12-22（火）〜12-25のいずれかと報道、公開時刻不明）。二次報道値：10月開始から2か月で85,077件の脆弱性報告・21,337件（25%）修正済み・594プロジェクト登録・高重大度100件の無作為抽出中99件を外部専門家が確認・報告1件約79ドル・パッチそのまま採用は17%。ニュースルーム一覧に現れない掲載形態で、Anthropic監視には/research/セクションの追加確認が必要。",
+    "【一次URL未特定】Anthropicと数学者David Jordanによる電算検証可能な量子トポロジーのLeanライブラリ公開（約356,000ファイル・約7,700万行・421結果のうち36がopen conjectures、ClaudeがLeanで執筆、構築用エージェント道具も同時公開）：Claude AI Daily Brief 2026-12-25の二次情報のみ。公開日時・一次URLとも未確認。",
+    "【一次URL未特定】Anthropic「saved logins」ベータ機能（米国の有料Pro/Max等向けに、Webパスワードの保存とサイトへのサインイン代行、毎回の承認なしの実行や離席中の定期タスク実行も選択可）：The Next Webが2026-12-22（火）発表と報道（newslocker経由で確認）。一次URL・公開時刻とも未確認。MD-CO・W2（認証を伴う消費者接点の拡大）に関係。",
+    "【一次URL未特定】Claude Opus 5.6のデータ保持方針の公開（消費者プランは従来どおり、セルフサーブClaude Platform顧客は30日保持）：adaptd.aiの2026-12-26付け二次情報のみ。一次URL・公開時刻とも未確認。Anthropicニュースルーム「Latest news」冒頭に当日日付（本日はDecember 26, 2026）とAnnouncements分類の表示があるが標題が本文抽出で確認できず、この公告との対応も未確認（同位置の表示は2026-12-25付けキャッシュではDecember 25, 2026となっており、当日日付の動的表示の可能性が高い）。",
+    "【一次URL未特定】AnthropicのAI研究自動化の内部統計（Automation Level 4到達率が2月<1%→8月26%→11月末約50%、研究者中央値のAIエージェント支出が1月以降約100倍（API表示価格換算）、リスク軽減の従業員時間が1〜10月に191%増）：aicodingnews.siの2026-12-25付け二次報道のみ。出所とされるAnthropic公開物（2026-12-21「Piloting a speed limit on AI self-improvement」関連と推定）の本文・該当箇所とも未確認。",
+    "OpenAI公式料金ページ https://developers.openai.com/api/docs/pricing/ は公開日時の表示がなく、価格・利用条件をevidence化できない（当日確認結果はEVD-20261226-0001要旨参照：既存モデル標準価格は2026-12-22記録と同一で値上げなし）。期限付き条件として、GPT-6 Astra for Law・GPT-6.2 Astra for Law・GPT-6 Rosalind・Healthcare各構成のプロモーション価格は「少なくとも2026-12-31まで」、GPT-6.3 Astra for Lawは2027-03-31まで、GPT-6.2 Astra/SolのUltrafastプロモーションは2027-02-28（太平洋時間）まで。各期限後の価格変更の有無を次回以降の確認対象とする。",
+    "継続未解決（前回から引き継ぎ）：①OpenAI自身のHugging Face事件報告 https://openai.com/index/hugging-face-incident-and-the-road-ahead/ は公開時刻が日付のみのためevidence化不可（本文は2026-12-18取得済み、EVD-20261218-0001参照）。②Chris Painterの米上院証言のmetr.org掲載分（2026-09-30、DEC-20261128-0001対象3）はUpdates索引で標題「Chris Painter's testimony to the U.S. Senate on AI agent incidents」を確認済みだが個別URL未特定・本文未取得。③Anthropicの2026-12-18「Expanding our safeguards on AI research」（次期Opusの事前学習研究ブロックとClaudeのLLM研究開発能力向上の減速方針。二次報道foxvectorではOpus 5.6が事前学習データ・モデル構造等の研究に関する質問を拒否または旧モデルへ回すとされる）、Dec 21公告群（Opus 5.6/Sonnet 5.6、アライメント技術報告2本、憲法更新、速度制限試験）、Dec 10 Risk Report更新はいずれも一覧表示が日付のみのため未evidence化。④Anthropicの事前学習損失ページ https://www.anthropic.com/research/measuring-capabilities-pacing-frontier は未取得。",
+    "反対証拠の手がかり（未確認・evidence化不可）：セキュリティ企業Symbolic SoftwareがAnthropicの暗号研究ノート222本のうち最も弱い10本を検証し「標題が主張するほど証明していない」と批判した、とClaude AI Daily Brief（2026-12-25）が伝えた。一次公開物の所在未特定。Symbolic Softwareの公開ドメインはallowed_source_domains外のためevidenceにはできず、2026-12-05の暗号共同声明（EVD-20261206-0002）周辺の反対証拠の手がかりとしてのみ記録。",
+    "監視限界：OpenAIは前回確認（2026-12-25T03:06:37+00:00、EVD-20261225-0001）から約23時間空いており、直近新着（2026-12-23付け）からは3日間新着がない休業期で、一時掲載・削除があれば検知できない。Anthropic（ニュースルーム最終新着Dec 21）・METR（Updates最終Dec 22）も同様の検知限界がある。"
+  ],
+  "usage": {
+    "collect": {
+      "cost": 0.54572566,
+      "unit": "provider_reported_USD",
+      "steps": [
+        {
+          "cost": 0.12188954,
+          "tokens": {
+            "total": 83992,
+            "input": 82546,
+            "output": 88,
+            "reasoning": 1349,
+            "cache": {
+              "write": 0,
+              "read": 9
+            }
+          }
+        },
+        {
+          "cost": 0.08493204,
+          "tokens": {
+            "total": 110529,
+            "input": 19874,
+            "output": 31,
+            "reasoning": 8070,
+            "cache": {
+              "write": 0,
+              "read": 82554
+            }
+          }
+        },
+        {
+          "cost": 0.06097276,
+          "tokens": {
+            "total": 122522,
+            "input": 7111,
+            "output": 74,
+            "reasoning": 5001,
+            "cache": {
+              "write": 0,
+              "read": 110336
+            }
+          }
+        },
+        {
+          "cost": 0.07229728,
+          "tokens": {
+            "total": 142022,
+            "input": 15332,
+            "output": 47,
+            "reasoning": 4275,
+            "cache": {
+              "write": 0,
+              "read": 122368
+            }
+          }
+        },
+        {
+          "cost": 0.20563404,
+          "tokens": {
+            "total": 182871,
+            "input": 3949,
+            "output": 4304,
+            "reasoning": 32794,
+            "cache": {
+              "write": 0,
+              "read": 141824
+            }
+          }
+        }
+      ]
+    },
+    "blue": {
+      "status": "skipped_partial_collection"
+    },
+    "red": {
+      "status": "skipped_partial_collection"
+    },
+    "arbiter": {
+      "status": "skipped_partial_collection"
+    }
+  },
+  "daily_budget": null,
+  "monthly_budget": null,
+  "finished_at": "2026-12-26T02:54:56.646370+00:00",
+  "revision_after": "77e4cf6506d75a57f508159ccff13ee1cb02ba6eeb84aff05b2bed7fc5500d95",
+  "dossier_hash": "5ea80b57d36d8f1ef1ee9c2be62886169ee8aaab4ae678f5c8f48b460a16e301"
+}
