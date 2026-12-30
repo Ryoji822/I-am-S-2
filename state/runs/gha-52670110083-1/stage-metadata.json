@@ -1,0 +1,69 @@
+{
+  "collect": {
+    "cost": 0.53719952,
+    "unit": "provider_reported_USD",
+    "steps": [
+      {
+        "cost": 0.13618644,
+        "tokens": {
+          "total": 88113,
+          "input": 83307,
+          "output": 129,
+          "reasoning": 4293,
+          "cache": {
+            "write": 0,
+            "read": 384
+          }
+        }
+      },
+      {
+        "cost": 0.09719068,
+        "tokens": {
+          "total": 126596,
+          "input": 37843,
+          "output": 155,
+          "reasoning": 4950,
+          "cache": {
+            "write": 0,
+            "read": 83648
+          }
+        }
+      },
+      {
+        "cost": 0.05386928,
+        "tokens": {
+          "total": 131473,
+          "input": 262,
+          "output": 263,
+          "reasoning": 4420,
+          "cache": {
+            "write": 0,
+            "read": 126528
+          }
+        }
+      },
+      {
+        "cost": 0.24995312,
+        "tokens": {
+          "total": 192073,
+          "input": 30758,
+          "output": 5423,
+          "reasoning": 34420,
+          "cache": {
+            "write": 0,
+            "read": 121472
+          }
+        }
+      }
+    ]
+  },
+  "blue": {
+    "status": "skipped_partial_collection"
+  },
+  "red": {
+    "status": "skipped_partial_collection"
+  },
+  "arbiter": {
+    "status": "skipped_partial_collection"
+  }
+}
